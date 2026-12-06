@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Line, No Mercy — Roast Your Codebase</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 0; padding: 2rem 1rem; background: #111; color: #f5f5f5; }
+  main { max-width: 640px; margin: 0 auto; }
+  h1 { font-size: 1.4rem; margin-bottom: .25rem; }
+  .sub { color: #aaa; margin-top: 0; }
+  .roast { font-size: 1.5rem; line-height: 1.5; background: #1d1d1d; border-left: 4px solid #ff5a5a; padding: 1rem 1.25rem; margin: 1.5rem 0; }
+  .roast .count { display: block; font-size: .8rem; color: #888; margin-top: .5rem; }
+  label { display: block; font-weight: 600; margin: 1rem 0 .4rem; }
+  textarea { width: 100%; min-height: 110px; box-sizing: border-box; background: #1d1d1d; color: #f5f5f5; border: 1px solid #444; border-radius: 6px; padding: .6rem; font-family: monospace; }
+  select, button { font: inherit; padding: .5rem .8rem; border-radius: 6px; border: 1px solid #444; background: #1d1d1d; color: #f5f5f5; }
+  button { background: #ff5a5a; border-color: #ff5a5a; color: #fff; cursor: pointer; font-weight: 600; }
+  .row { display: flex; gap: .5rem; flex-wrap: wrap; align-items: center; margin-top: .75rem; }
+  .hint { color: #888; font-size: .85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>One Line, No Mercy</h1>
+  <p class="sub">Paste a messy codebase. Get one brutally honest line back.</p>
+
+  <blockquote class="roast" id="roast"></blockquote>
+
+  <label for="snippet">Your code snippet</label>
+  <textarea id="snippet" placeholder="Paste the mess here — a god-function, a TODO from 2019, a file called final_FINAL_v2…"></textarea>
+
+  <label for="archetype">Or pick the mess you recognise</label>
+  <select id="archetype">
+    <option value="main">The cold case (TODOs + god-function + README)</option>
+    <option value="todo">TODO graveyard</option>
+    <option value="godfunction">God-function</option>
+    <option value="final">final_FINAL_v2 files</option>
+    <option value="node_modules">node_modules committed</option>
+    <option value="readme">“It works on my machine” README</option>
+    <option value="copypaste">Copy-paste spaghetti</option>
+  </select>
+
+  <div class="row">
+    <button id="roastBtn" type="button">Roast it</button>
+    <span class="hint">Everything runs locally — no network, no upload, no mercy.</span>
+  </div>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
