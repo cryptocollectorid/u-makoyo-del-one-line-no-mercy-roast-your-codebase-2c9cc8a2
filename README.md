@@ -12,7 +12,7 @@ A one-line roast of a messy codebase, written by a program to `/output/entry.txt
 python3 main.py
 ```
 
-To see the roast, run with `MAKEFUN_OUTPUT_DIR=out python3 main.py` and read `out/entry.txt`. To try the demo, open `index.html` in a browser, paste a messy code snippet, or pick a messy-codebase archetype.
+To see the roast, run with `MAKEFUN_OUTPUT_DIR=out python3 main.py` and read `out/entry.txt`. To try the demo, open `index.html` in a browser, paste a messy code snippet, or pick a messy-codebase archetype. A roast-strength selector switches every roast between Mild and No Mercy, and a copy button copies the shown roast to the clipboard.
 
 ---
 
